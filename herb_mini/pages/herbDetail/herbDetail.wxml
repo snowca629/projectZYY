@@ -1,0 +1,40 @@
+<view class="container detail-page">
+  <!-- 头部卡片：名称与标签 -->
+  <view class="header-card">
+    <view class="herb-title">{{herb.herb_name}}</view>
+    <view class="herb-tag" wx:if="{{herb.herb_label}}">{{herb.herb_label}}</view>
+  </view>
+
+  <!-- 内容详情区 -->
+  <view class="content-box">
+    <view class="section">
+      <view class="section-title">
+        <text class="icon">📝</text>
+        <text>药材简介</text>
+      </view>
+      <view class="section-content">{{herb.herb_desc}}</view>
+    </view>
+
+    <view class="divider"></view>
+
+    <view class="section">
+      <view class="section-title">
+        <text class="icon">✨</text>
+        <text>主要功效</text>
+      </view>
+      <view class="section-content">{{herb.herb_effect}}</view>
+    </view>
+
+    <view class="divider"></view>
+
+    <view class="section">
+      <view class="section-title">
+        <text class="icon">🍵</text>
+        <text>使用方法</text>
+      </view>
+      <view class="section-content">{{herb.herb_usage}}</view>
+    </view>
+  </view>
+  
+  <view class="footer-tips">温馨提示：中药使用请咨询专业医师</view>
+</view>

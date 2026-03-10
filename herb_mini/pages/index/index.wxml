@@ -1,0 +1,39 @@
+<view class="container">
+  <ui-banner title="草药识别助手" subTitle="辨草木之性，知本草之用">
+    <view class="banner-badge">国风版</view>
+  </ui-banner>
+
+  <view class="page-body">
+    <!-- 搜索卡片 -->
+    <view class="ui-card">
+      <view class="ui-card-title">中药查询</view>
+      <view class="ui-input-wrap">
+        <input class="ui-input" placeholder="输入中药名，如：人参、当归" bindinput="onInput" confirm-type="search" bindconfirm="onSearch" />
+        <button class="search-btn" bindtap="onSearch">查询</button>
+      </view>
+      <view class="hint">支持名称/功效/标签模糊搜索</view>
+    </view>
+
+    <!-- 功能宫格 -->
+    <view class="ui-card">
+      <view class="ui-card-title">快捷入口</view>
+      <ui-feature-grid items="{{features}}" bind:itemtap="onFeatureTap" />
+    </view>
+
+    <!-- 推荐卡片 -->
+    <view class="ui-card" bindtap="goRecommend">
+      <view class="ui-card-title">每日养生建议</view>
+      <view class="recommend-row">
+        <view class="recommend-text">{{todayRecommend.title}}</view>
+        <view class="recommend-sub">{{todayRecommend.desc}}</view>
+      </view>
+      <view class="recommend-more">查看养生秘方 →</view>
+    </view>
+  </view>
+
+  <!-- 悬浮拍照按钮 -->
+  <button class="fab" bindtap="takePhoto">
+    <text class="fab-icon">📷</text>
+    <text class="fab-text">拍照识药</text>
+  </button>
+</view>

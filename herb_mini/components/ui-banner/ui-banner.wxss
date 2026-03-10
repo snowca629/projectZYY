@@ -1,0 +1,56 @@
+.ui-banner {
+  position: relative;
+  width: 100%;
+  height: 320rpx;
+  overflow: hidden;
+  background-color: var(--primary-color);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.ui-banner__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #2e4e3f 0%, #4a705e 100%);
+  opacity: 0.9;
+}
+
+/* 装饰纹样 - 简单的国风圆圈 */
+.ui-banner__bg::before {
+  content: "";
+  position: absolute;
+  width: 400rpx;
+  height: 400rpx;
+  border: 2rpx solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  top: -100rpx;
+  right: -100rpx;
+}
+
+.ui-banner__content {
+  position: relative;
+  z-index: 1;
+}
+
+.ui-banner__title {
+  font-size: 44rpx;
+  font-weight: bold;
+  letter-spacing: 4rpx;
+  margin-bottom: 12rpx;
+}
+
+.ui-banner__sub {
+  font-size: 26rpx;
+  opacity: 0.8;
+  letter-spacing: 2rpx;
+}
+
+.ui-banner__extra {
+  margin-top: 20rpx;
+}

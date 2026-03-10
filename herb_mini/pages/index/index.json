@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "中草药识别助手",
+  "usingComponents": {
+    "ui-banner": "/components/ui-banner/ui-banner",
+    "ui-feature-grid": "/components/ui-feature-grid/ui-feature-grid"
+  }
+}

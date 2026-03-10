@@ -1,0 +1,33 @@
+<view class="container">
+  <!-- 搜索结果标题 -->
+  <view class="search-header">
+    <view class="search-title">
+      <text class="icon">🔍</text>
+      <text class="text">搜索结果</text>
+    </view>
+    <view class="search-keyword" wx:if="{{keyword}}">
+      <text>关键词：</text>
+      <text class="keyword">{{keyword}}</text>
+    </view>
+  </view>
+
+  <!-- 搜索结果列表 -->
+  <view class="herb-list">
+    <block wx:for="{{herbs}}" wx:key="herb_num">
+      <view class="herb-item" bindtap="goToDetail" data-id="{{item.herb_num}}">
+        <view class="herb-icon">🌿</view>
+        <view class="herb-info">
+          <view class="herb-name">{{item.herb_name}}</view>
+          <view class="herb-label" wx:if="{{item.herb_label}}">{{item.herb_label}}</view>
+        </view>
+        <view class="arrow">›</view>
+      </view>
+    </block>
+    
+    <!-- 空状态 -->
+    <view class="empty-state" wx:if="{{!loading && herbs.length === 0}}">
+      <text class="empty-icon">🍃</text>
+      <text class="empty-text">未找到相关药材</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,154 @@
+
+page {
+  background: #fdfaf2; 
+  font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", serif;
+
+ 
+  --primary-color: #2e4e3f; 
+  --accent-color: #8b4513; 
+  --highlight-color: #d4a017; 
+  --danger-color: #a52a2a; 
+
+  
+  --bg-light: #f7f3e8;
+  --bg-paper: #fdfaf2;
+  --text-main: #2c3e50;
+  --text-sub: #7f8c8d;
+
+  /* 阴影与边框 */
+  --card-shadow: 0 10rpx 40rpx rgba(46, 78, 63, 0.08);
+  --card-border: 1rpx solid rgba(46, 78, 63, 0.06);
+}
+
+.container {
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 通用：圆角卡片 */
+.ui-card {
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: var(--card-shadow);
+  border: var(--card-border);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 通用：卡片标题 */
+.ui-card-title {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+}
+
+.ui-card-title::before {
+  content: "";
+  width: 8rpx;
+  height: 30rpx;
+  background: var(--primary-color);
+  margin-right: 16rpx;
+  border-radius: 4rpx;
+}
+
+
+.ui-tag {
+  display: inline-block;
+  padding: 6rpx 20rpx;
+  font-size: 22rpx;
+  border-radius: 999rpx;
+  margin-right: 12rpx;
+  background: var(--bg-light);
+  color: var(--primary-color);
+  border: 1rpx solid rgba(46, 78, 63, 0.10);
+}
+
+/* 通用：分隔线 */
+.ui-divider {
+  height: 1rpx;
+  background: rgba(46, 78, 63, 0.10);
+  margin: 20rpx 0;
+}
+
+/* 通用：按钮（微信 button 组件覆盖） */
+.ui-btn-primary {
+  background: var(--primary-color) !important;
+  color: #fff !important;
+  border-radius: 999rpx !important;
+  font-weight: 600;
+}
+
+.ui-btn-primary::after {
+  border: none;
+}
+
+.ui-btn-ghost {
+  background: transparent !important;
+  color: var(--primary-color) !important;
+  border: 2rpx solid rgba(46, 78, 63, 0.45) !important;
+  border-radius: 999rpx !important;
+  font-weight: 600;
+}
+
+.ui-btn-ghost::after {
+  border: none;
+}
+
+/* 通用：输入框容器 */
+.ui-input-wrap {
+  display: flex;
+  align-items: center;
+  background: var(--bg-light);
+  border-radius: 18rpx;
+  padding: 10rpx;
+  border: 1rpx solid rgba(46, 78, 63, 0.08);
+}
+
+.ui-input {
+  flex: 1;
+  height: 80rpx;
+  padding: 0 24rpx;
+  font-size: 28rpx;
+  color: var(--text-main);
+}
+
+/* 通用：空状态 */
+.ui-empty {
+  padding: 80rpx 30rpx;
+  text-align: center;
+  color: var(--text-sub);
+}
+
+.ui-empty-title {
+  font-size: 30rpx;
+  color: var(--text-main);
+  font-weight: 700;
+  margin-bottom: 12rpx;
+}
+
+.ui-empty-desc {
+  font-size: 24rpx;
+  line-height: 1.6;
+}
+
+/* 通用：骨架屏（简易） */
+.ui-skeleton {
+  background: linear-gradient(90deg, rgba(46, 78, 63, 0.06), rgba(46, 78, 63, 0.02), rgba(46, 78, 63, 0.06));
+  background-size: 200% 100%;
+  animation: ui-skeleton 1.1s ease-in-out infinite;
+  border-radius: 16rpx;
+}
+
+@keyframes ui-skeleton {
+  0% {
+    background-position: 0% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

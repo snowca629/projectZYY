@@ -1,0 +1,10 @@
+<view class="ui-banner">
+  <view class="ui-banner__bg"></view>
+  <view class="ui-banner__content">
+    <view class="ui-banner__title">{{title}}</view>
+    <view class="ui-banner__sub" wx:if="{{subTitle}}">{{subTitle}}</view>
+    <view class="ui-banner__extra">
+      <slot></slot>
+    </view>
+  </view>
+</view>

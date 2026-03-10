@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/search/search",
+    "pages/recommend",
+    "pages/recommend/recommend",
+    "pages/result/result",
+    "pages/herbList/herbList",
+    "pages/herbDetail/herbDetail"
+  ],
+  "window": {
+    "navigationBarTitleText": "草药识别助手",
+    "navigationBarBackgroundColor": "#4caf50",
+    "navigationBarTextStyle": "white",
+    "backgroundTextStyle": "light"
+  }
+}

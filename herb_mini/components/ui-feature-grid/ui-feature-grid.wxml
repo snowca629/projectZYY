@@ -1,0 +1,14 @@
+<view class="grid">
+  <view
+    class="grid-item"
+    wx:for="{{items}}"
+    wx:key="key"
+    bindtap="onTap"
+    data-key="{{item.key}}"
+    data-url="{{item.url}}"
+  >
+    <view class="grid-icon">{{item.icon}}</view>
+    <view class="grid-title">{{item.title}}</view>
+    <view class="grid-sub" wx:if="{{item.sub}}">{{item.sub}}</view>
+  </view>
+</view>

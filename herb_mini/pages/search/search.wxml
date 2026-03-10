@@ -1,0 +1,12 @@
+<view class="container">
+  <text class="title">搜索结果</text>
+  <text class="keyword">关键词：{{query}}</text>
+
+  <view class="result-list">
+    <block wx:for="{{results}}" wx:key="index">
+      <view class="result-item">
+        <text>{{item.name}}</text>
+      </view>
+    </block>
+  </view>
+</view>
